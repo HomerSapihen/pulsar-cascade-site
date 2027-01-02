@@ -1,38 +1,115 @@
 <!doctype html>
-<html lang="tr">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pulsar Cascade</title>
-<meta name="description" content="Neon uzayda tuğla kırma: 6 uzay dünyası, 48 bölüm, boss savaşları, ışık hızı kombolar.">
+<meta name="description" content="A brick breaker with a story for iPhone and iPad. Launch Lumi, break the bricks and bring back the light. The first world is free.">
+<link rel="alternate" hreflang="en" href="./">
+<link rel="alternate" hreflang="tr" href="tr.html">
 <link rel="icon" href="icon.png">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Chakra+Petch:wght@400;600&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Lora:ital@1&family=Outfit:wght@400;700&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="wrap">
 <header class="top">
-  <a class="brand" href="./">PULSAR CASCADE</a>
-  <nav><a href="support.html">Destek</a><a href="privacy.html">Gizlilik</a><a href="press.html">Press</a></nav>
+  <a class="brand" href="./">Pulsar <span>Cascade</span></a>
+  <nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="press.html">Press</a><a href="tr.html" lang="tr" hreflang="tr">Türkçe</a></nav>
 </header>
 
+<main>
 <section class="hero">
   <div>
-    <h1>Neon Uzayda Tuğla Kır</h1>
-    <p class="lede">6 uzay dünyası, 48 bölüm ve her dünyanın sonunda bir boss. Kombo yaptıkça ışık hızına geç, yeni gezegenlere var, raketini atölyede güçlendir. İlk dünya ücretsiz; diğer 5 dünya tek seferlik Pro satın alımıyla hemen açılır.</p>
-    <p>iPhone ve iPad için. Dikey ve yatay oynanır; parmağınla kaydır ya da telefonu eğerek yönet.</p>
-    <a class="cta" href="https://apps.apple.com/tr/app/pulsar-cascade/id6812719839">APP STORE'DAN İNDİR</a>
+    <h1>Break The Bricks,<br>Bring Back The Light</h1>
+    <p class="lede">A Pulsar went out and six worlds fell dark. Launch Lumi, break the bricks and bring the light home.</p>
+    <a class="cta" href="https://apps.apple.com/app/pulsar-cascade/id6812719839">Download On The App Store</a>
+    <p>The first world is free. For iPhone and iPad, in English and Turkish. Every level plays offline.</p>
   </div>
-  <img src="icon.png" alt="Pulsar Cascade uygulama simgesi" width="240" height="240">
+  <div class="reveal" id="reveal">
+    <div class="frame">
+      <img src="img/isik_a_en.jpg" alt="Level 1-1 at the start: bricks shaped like a lantern over a dark shore" width="720" height="1558">
+      <img class="lit" src="img/isik_b_en.jpg" alt="The same level near the end: the sky, the sea and the houses are lit again" width="720" height="1558">
+      <i></i>
+    </div>
+    <label for="light">Drag Lumi to bring back the light</label>
+    <input id="light" type="range" min="0" max="100" value="50" autocomplete="off">
+  </div>
 </section>
 
-<section class="lang" lang="en">
-  <h1>Break Bricks In Neon Space</h1>
-  <p class="lede">6 space worlds, 48 levels and a boss at the end of each world. Chain combos to jump to light speed, arrive at new planets and upgrade your paddle in the workshop. World 1 is free; the other 5 worlds open right away with a one-time Pro purchase.</p>
-  <p>For iPhone and iPad. Play in portrait or landscape; swipe or tilt to steer.</p>
+<section class="part story">
+  <img src="img/pulsar.jpg" alt="The Pulsar shining above the lighthouse of Lantern Shore" width="1240" height="937" loading="lazy">
+  <div>
+    <h2>The Night The Pulsar Went Out</h2>
+    <div class="tale">
+      <p>Once, a Pulsar burned at the heart of the galaxy. Everyone lost in the dark would look to it.</p>
+      <p>One night the Hush came. It broke the light apart and sealed it above six worlds.</p>
+      <p>Only one spark was left. Her name is Lumi.</p>
+      <p>You are the last lightkeeper.</p>
+    </div>
+    <p>Every world has its own short story scenes. Skip them if you like, and watch them again later.</p>
+  </div>
 </section>
 
-<footer>© 2026 Pulsar Cascade · <a href="privacy.html">Gizlilik / Privacy</a> · <a href="support.html">Destek / Support</a></footer>
+<section class="part">
+  <h2>Six Worlds, Six Guardians</h2>
+  <p class="lede">Every world starts in the dark and lights up as you break bricks. At the end of each one a guardian is waiting, and each has its own rule.</p>
+  <ul class="guardians">
+    <li><img src="img/guardian_1.jpg" alt="" width="740" height="560" loading="lazy"><h3>The Watchman</h3><p class="world">Lantern Shore</p><p>Armored while its eye is closed.</p></li>
+    <li><img src="img/guardian_2.jpg" alt="" width="740" height="560" loading="lazy"><h3>The Twin Moths</h3><p class="world">Petal Garden</p><p>Split in two at half health.</p></li>
+    <li><img src="img/guardian_3.jpg" alt="" width="740" height="560" loading="lazy"><h3>Frozen Heart</h3><p class="world">Glass Glacier</p><p>Hides in a shell of ice you must break first.</p></li>
+    <li><img src="img/guardian_4.jpg" alt="" width="740" height="560" loading="lazy"><h3>The Clockmaker</h3><p class="world">Golden Clockwork</p><p>Spinning gears bounce the ball away.</p></li>
+    <li><img src="img/guardian_5.jpg" alt="" width="740" height="560" loading="lazy"><h3>Mother Spore</h3><p class="world">Emerald Deep</p><p>Regrows the bricks you break.</p></li>
+    <li><img src="img/guardian_6.jpg" alt="" width="740" height="560" loading="lazy"><h3>The Hush</h3><p class="world">Crimson Crown</p><p>Puts out the light.</p></li>
+  </ul>
+  <p class="note" style="margin-top:28px">Lantern Shore is free. The other five worlds are part of Pro.</p>
+</section>
+
+<section class="part play">
+  <video src="press/trailer.mp4" controls playsinline preload="none" poster="img/boss_en.jpg"></video>
+  <div>
+    <h2>Fast, Colorful Play</h2>
+    <dl class="feats">
+      <dt>48 levels</dt><dd>42 of them are pictures made of bricks: a lighthouse, a penguin, an owl, a jellyfish, a dragon. In the other 6 you face a guardian.</dd>
+      <dt>FEVER</dt><dd>Every brick charges the bar. When it fills up, all balls turn to fire and score doubles.</dd>
+      <dt>Mega powers</dt><dd>Ball Storm, Supernova and Row Laser, on top of fireball, laser, multi-ball and wide paddle.</dd>
+      <dt>Paddle Workshop</dt><dd>6 upgrades and 4 body types. Some unlock in later worlds.</dd>
+      <dt>Your own look</dt><dd>Watch balls, ball trails, paddle colors and break effects live before you get them.</dd>
+      <dt>Your way to play</dt><dd>Swipe or tilt to steer, in portrait or landscape.</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="part">
+  <h2>From The Game</h2>
+  <ul class="shots">
+    <li><img src="img/oyun_en.jpg" alt="" width="720" height="1558" loading="lazy"><span>Level 3-2, a penguin made of bricks</span></li>
+    <li><img src="img/dunyalar_en.jpg" alt="" width="720" height="1558" loading="lazy"><span>World map: how much light is back in the Petal Garden</span></li>
+    <li><img src="img/gunluk_en.jpg" alt="" width="720" height="1558" loading="lazy"><span>Star Log: every level you finish adds its own line</span></li>
+    <li><img src="img/magaza_en.jpg" alt="" width="720" height="1558" loading="lazy"><span>See every look live before you get it</span></li>
+  </ul>
+  <p class="note" style="margin-top:20px">Worlds 2 to 6 need Pro.</p>
+</section>
+
+<section class="part">
+  <h2>Free And Pro</h2>
+  <div class="plans">
+    <div class="plan"><h3>Free</h3><p class="price">$0</p><ul><li>Lantern Shore: 8 levels, one of them a guardian</li><li>Its story scenes</li><li>Shows ads</li></ul></div>
+    <div class="plan pro"><h3>Pro</h3><p class="price">$0.99, one time</p><ul><li>The other 5 worlds right away: 40 levels, 5 of them guardians</li><li>Endless Mode</li><li>No ads</li><li>200 crystals</li></ul></div>
+  </div>
+  <p style="margin-top:22px">No subscription. Crystals are earned by playing; optional crystal packs are also sold. Prices can differ by country. Only purchases, restoring purchases and ads need a connection.</p>
+  <a class="cta" href="https://apps.apple.com/app/pulsar-cascade/id6812719839">Download On The App Store</a>
+</section>
+</main>
+
+<footer>© 2026 Pulsar Cascade · <a href="privacy.html">Privacy</a> · <a href="support.html">Support</a> · <a href="press.html">Press</a></footer>
 </div>
+<script>
+  var r = document.getElementById('light'), box = document.getElementById('reveal');
+  function light() { box.style.setProperty('--p', (r.value * 1.32 - 16) + '%'); }
+  r.addEventListener('input', light); light();
+</script>
 </body>
 </html>
